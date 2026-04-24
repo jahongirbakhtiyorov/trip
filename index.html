@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trip Страхование</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__left">
+            <a href="#regis" class="header__logo link">
+              <img
+                src="./images/logo.png"
+                alt="Trip Страхование"
+                class="img header__logo-img"
+              />
+            </a>
+          </div>
+          <div class="header__center">
+            <ul class="list header__list">
+              <li class="list__item header__list-item">
+                <a href="#services" class="header__link link">Продукты ▾</a>
+              </li>
+              <li class="list__item header__list-item">
+                <a href="#otziv" class="header__link link">Отзывы</a>
+              </li>
+              <li class="list__item header__list-item">
+                <a href="#footer" class="header__link link">Партнерам</a>
+              </li>
+            </ul>
+          </div>
+          <div class="header__right">
+            <div class="header__promo">
+              <button class="btn header__btn js-promo-btn">Скидки</button>
+              <div class="header__promo-drop js-promo-drop">
+                <p class="text">У вас нет промокодов</p>
+              </div>
+            </div>
+            <button class="header__burger js-burger" aria-label="Меню">
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="header__mobile js-mobile-menu">
+        <ul class="list header__mobile-list">
+          <li class="list__item header__mobile-item">
+            <a href="#services" class="header__mobile-link link js-mobile-link"
+              >Продукты</a
+            >
+          </li>
+          <li class="list__item header__mobile-item">
+            <a href="#otziv" class="header__mobile-link link js-mobile-link"
+              >Отзывы</a
+            >
+          </li>
+          <li class="list__item header__mobile-item">
+            <a href="#footer" class="header__mobile-link link js-mobile-link"
+              >Партнерам</a
+            >
+          </li>
+          <li class="list__item header__mobile-item">
+            <button class="btn header__mobile-btn">✉ Скидки</button>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="regis" id="regis">
+      <div class="container">
+        <div class="regis__top">
+          <h1 class="title regis__title">Страхование путешественников</h1>
+          <p class="text regis__text">Полис, который действительно работает</p>
+        </div>
+        <div class="regis__center">
+          <div class="regis__form">
+            <input
+              type="text"
+              class="regis__input js-inp1"
+              placeholder="Куда едем?"
+            />
+            <div class="regis__divider"></div>
+            <div class="regis__date-wrap js-date-wrap1">
+              <input
+                type="text"
+                class="regis__input js-inp2"
+                placeholder="05.03.2023"
+                readonly
+              />
+            </div>
+            <div class="regis__divider"></div>
+            <div class="regis__date-wrap js-date-wrap2">
+              <input
+                type="text"
+                class="regis__input js-inp3"
+                placeholder="05.03.2023"
+                readonly
+              />
+            </div>
+            <div class="regis__divider"></div>
+            <select class="regis__select js-inp4">
+              <option value="1">1 человек</option>
+              <option value="2">2 человека</option>
+              <option value="3">3 человека</option>
+              <option value="4">4 человека</option>
+              <option value="5">5 человек</option>
+            </select>
+          </div>
+          <div class="regis__calendar js-calendar">
+            <div class="regis__calendar-inner">
+              <div class="regis__calendar-month js-cal-left"></div>
+              <div class="regis__calendar-month js-cal-right"></div>
+            </div>
+          </div>
+        </div>
+        <div class="regis__bottom">
+          <button class="btn regis__btn">Узнать стоимость</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services__inner">
+          <ul class="list services__list">
+            <li class="list__item services__item">
+              <div class="services__item-left">
+                <h2 class="title services__title">Покрываем коронавирус</h2>
+                <p class="text services__text">
+                  Все наши полисы покрывают лечение и диагностику в случае
+                  заражения COVID-19, ведь не все страны готовы лечить
+                  коронавирус за свой счет. Максимальное покрытие по медицинским
+                  расходам составит 100 000 USD/EUR. Также полисом предусмотрена
+                  компенсация по риску отмены поездки, если застрахованный
+                  заболеет COVID-19.
+                </p>
+                <a href="#" class="services__more link">Читать далее</a>
+              </div>
+              <div class="services__item-right">
+                <img
+                  src="./images/Online Doctor-rafiki 1.png"
+                  alt="Покрываем коронавирус"
+                  class="img services__img"
+                />
+              </div>
+            </li>
+            <li class="list__item services__item services__item--reverse">
+              <div class="services__item-right">
+                <img
+                  src="./images/Medicine-amico.png"
+                  alt="Помощь при обострении хронических заболеваний"
+                  class="img services__img"
+                />
+              </div>
+              <div class="services__item-left">
+                <h2 class="title services__title">
+                  Помощь при обострении хронических заболеваний
+                </h2>
+                <p class="text services__text">
+                  Сейчас даже у людей моложе 30 лет есть хронические
+                  заболевания, которые время от времени дают о себе знать. Не
+                  говоря уже о пожилых людях – для них помощь при обострении
+                  хронических заболеваний особенно важна. Поэтому мы предлагаем
+                  одно из самых больших покрытий на рынке по купированию
+                  обострений хронических заболеваний – до 3 000 $.
+                </p>
+                <a href="#" class="services__more link">Читать далее</a>
+              </div>
+            </li>
+            <li class="list__item services__item">
+              <div class="services__item-left">
+                <h2 class="title services__title">Доктор онлайн 24/7</h2>
+                <p class="text services__text">
+                  Чтобы не тратить время на дорогу до клиники и ожидание врача,
+                  наши клиенты могут бесплатно получить онлайн-консультацию
+                  терапевта или педиатра в приложении на смартфоне. Эта опция
+                  включена во все страховки независимо от тарифа. Врач отвечает
+                  сразу же 24/7 в видео- или онлайн-чате. Нужно лишь установить
+                  наше приложение.
+                </p>
+                <a href="#" class="services__more link">Читать далее</a>
+              </div>
+              <div class="services__item-right">
+                <img
+                  src="./images/Doctors-pana.png"
+                  alt="Доктор онлайн 24/7"
+                  class="img services__img"
+                />
+              </div>
+            </li>
+            <li class="list__item services__item services__item--reverse">
+              <div class="services__item-right">
+                <img
+                  src="./images/Online Doctor-rafiki 1.png"
+                  alt="Только проверенные клиники"
+                  class="img services__img"
+                />
+              </div>
+              <div class="services__item-left">
+                <h2 class="title services__title">
+                  Только проверенные клиники
+                </h2>
+                <p class="text services__text">
+                  Мы контролируем качество работы медицинских учреждений с
+                  помощью Ваших рейтингов и отзывов на нашем сайте. Если мы
+                  получаем более 2-х негативных отзывов по клинике, то просто
+                  перестаем с ней работать. Таким образом, наших клиентов
+                  направляют только в проверенные клиники, где быстро оказывают
+                  квалифицированную медицинскую помощь.
+                </p>
+                <a href="#" class="services__more link">Читать далее</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="kupit" id="kupit">
+      <div class="container">
+        <div class="kupit__inner">
+          <div class="kupit__top">
+            <h3 class="title kupit__title">Как купить полис?</h3>
+          </div>
+          <div class="kupit__bottom">
+            <ul class="list kupit__list">
+              <li class="list__item kupit__item">
+                <span class="kupit__num text">1</span>
+                <img
+                  src="./images/calc.png"
+                  alt="Рассчитайте онлайн стоимость полиса"
+                  class="img kupit__img"
+                />
+                <span class="kupit__text text"
+                  >Рассчитайте онлайн стоимость полиса</span
+                >
+              </li>
+              <li class="list__item kupit__item">
+                <span class="kupit__num text">2</span>
+                <img
+                  src="./images/write.png"
+                  alt="Введите данные о вашей поездке"
+                  class="img kupit__img"
+                />
+                <span class="kupit__text text"
+                  >Введите данные о вашей поездке</span
+                >
+              </li>
+              <li class="list__item kupit__item">
+                <span class="kupit__num text">3</span>
+                <img
+                  src="./images/money.png"
+                  alt="Оплатите полис через интернет"
+                  class="img kupit__img"
+                />
+                <span class="kupit__text text"
+                  >Оплатите полис через интернет</span
+                >
+              </li>
+              <li class="list__item kupit__item">
+                <span class="kupit__num text">4</span>
+                <img
+                  src="./images/print.png"
+                  alt="Получите полис на e-mail и распечатайте"
+                  class="img kupit__img"
+                />
+                <span class="kupit__text text"
+                  >Получите полис на e-mail и распечатайте</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="karusel" id="karusel">
+      <div class="karusel__track">
+        <span class="karusel__item">Великобритания</span>
+        <span class="karusel__item">Германия</span>
+        <span class="karusel__item">Франция</span>
+        <span class="karusel__item">Чехия</span>
+        <span class="karusel__item">Дания</span>
+        <span class="karusel__item">Финляндия</span>
+        <span class="karusel__item">Испания</span>
+        <span class="karusel__item">Италия</span>
+        <span class="karusel__item">Польша</span>
+        <span class="karusel__item">Австрия</span>
+        <span class="karusel__item">Великобритания</span>
+        <span class="karusel__item">Германия</span>
+        <span class="karusel__item">Франция</span>
+        <span class="karusel__item">Чехия</span>
+        <span class="karusel__item">Дания</span>
+        <span class="karusel__item">Финляндия</span>
+        <span class="karusel__item">Испания</span>
+        <span class="karusel__item">Италия</span>
+        <span class="karusel__item">Польша</span>
+        <span class="karusel__item">Австрия</span>
+      </div>
+      <div class="karusel__track karusel__track--reverse">
+        <span class="karusel__item">Великобритания</span>
+        <span class="karusel__item">Германия</span>
+        <span class="karusel__item">Франция</span>
+        <span class="karusel__item">Чехия</span>
+        <span class="karusel__item">Дания</span>
+        <span class="karusel__item">Финляндия</span>
+        <span class="karusel__item">Испания</span>
+        <span class="karusel__item">Италия</span>
+        <span class="karusel__item">Польша</span>
+        <span class="karusel__item">Австрия</span>
+        <span class="karusel__item">Великобритания</span>
+        <span class="karusel__item">Германия</span>
+        <span class="karusel__item">Франция</span>
+        <span class="karusel__item">Чехия</span>
+        <span class="karusel__item">Дания</span>
+        <span class="karusel__item">Финляндия</span>
+        <span class="karusel__item">Испания</span>
+        <span class="karusel__item">Италия</span>
+        <span class="karusel__item">Польша</span>
+        <span class="karusel__item">Австрия</span>
+      </div>
+    </section>
+
+    <section class="otziv" id="otziv">
+      <div class="container">
+        <div class="otziv__inner">
+          <div class="otziv__top">
+            <h3 class="title otziv__title">Отзывы</h3>
+          </div>
+          <div class="otziv__bottom">
+            <ul class="list otziv__list js-otziv-list">
+              <li class="list__item otziv__item">
+                <div class="otziv__item-top">
+                  <div class="otziv__item-top-left">
+                    <img
+                      src="./images/stars.png"
+                      alt="Рейтинг"
+                      class="img otziv__stars"
+                    />
+                  </div>
+                  <div class="otziv__item-top-right">
+                    <span class="otziv__date text">05/02/2023</span>
+                  </div>
+                </div>
+                <div class="otziv__item-center">
+                  <p class="text otziv__text">
+                    Много лет пользуюсь предпочитаю другим компаниям!
+                    Оперативный чат, посмотрим как будет дальше! Пока все
+                    отлично)
+                  </p>
+                </div>
+                <div class="otziv__item-bottom">
+                  <div class="otziv__item-bottom-left">
+                    <img
+                      src="./images/vasiliy.png"
+                      alt="Василий Петров"
+                      class="img otziv__avatar"
+                    />
+                  </div>
+                  <div class="otziv__item-bottom-right">
+                    <span class="otziv__name text">Василий Петров</span>
+                  </div>
+                </div>
+              </li>
+              <li class="list__item otziv__item">
+                <div class="otziv__item-top">
+                  <div class="otziv__item-top-left">
+                    <img
+                      src="./images/stars.png"
+                      alt="Рейтинг"
+                      class="img otziv__stars"
+                    />
+                  </div>
+                  <div class="otziv__item-top-right">
+                    <span class="otziv__date text">05/02/2023</span>
+                  </div>
+                </div>
+                <div class="otziv__item-center">
+                  <p class="text otziv__text">
+                    Много лет пользуюсь предпочитаю другим компаниям!
+                    Оперативный чат, посмотрим как будет дальше! Пока все
+                    отлично)
+                  </p>
+                </div>
+                <div class="otziv__item-bottom">
+                  <div class="otziv__item-bottom-left">
+                    <img
+                      src="./images/vasiliy.png"
+                      alt="Василий Петров"
+                      class="img otziv__avatar"
+                    />
+                  </div>
+                  <div class="otziv__item-bottom-right">
+                    <span class="otziv__name text">Василий Петров</span>
+                  </div>
+                </div>
+              </li>
+              <li class="list__item otziv__item">
+                <div class="otziv__item-top">
+                  <div class="otziv__item-top-left">
+                    <img
+                      src="./images/stars.png"
+                      alt="Рейтинг"
+                      class="img otziv__stars"
+                    />
+                  </div>
+                  <div class="otziv__item-top-right">
+                    <span class="otziv__date text">05/02/2023</span>
+                  </div>
+                </div>
+                <div class="otziv__item-center">
+                  <p class="text otziv__text">
+                    Много лет пользуюсь предпочитаю другим компаниям!
+                    Оперативный чат, посмотрим как будет дальше! Пока все
+                    отлично)
+                  </p>
+                </div>
+                <div class="otziv__item-bottom">
+                  <div class="otziv__item-bottom-left">
+                    <img
+                      src="./images/vasiliy.png"
+                      alt="Василий Петров"
+                      class="img otziv__avatar"
+                    />
+                  </div>
+                  <div class="otziv__item-bottom-right">
+                    <span class="otziv__name text">Василий Петров</span>
+                  </div>
+                </div>
+              </li>
+              <li class="list__item otziv__item">
+                <div class="otziv__item-top">
+                  <div class="otziv__item-top-left">
+                    <img
+                      src="./images/stars.png"
+                      alt="Рейтинг"
+                      class="img otziv__stars"
+                    />
+                  </div>
+                  <div class="otziv__item-top-right">
+                    <span class="otziv__date text">05/02/2023</span>
+                  </div>
+                </div>
+                <div class="otziv__item-center">
+                  <p class="text otziv__text">
+                    Много лет пользуюсь предпочитаю другим компаниям!
+                    Оперативный чат, посмотрим как будет дальше! Пока все
+                    отлично)
+                  </p>
+                </div>
+                <div class="otziv__item-bottom">
+                  <div class="otziv__item-bottom-left">
+                    <img
+                      src="./images/vasiliy.png"
+                      alt="Василий Петров"
+                      class="img otziv__avatar"
+                    />
+                  </div>
+                  <div class="otziv__item-bottom-right">
+                    <span class="otziv__name text">Василий Петров</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div class="otziv__dots js-otziv-dots">
+              <span class="otziv__dot otziv__dot--active js-otziv-dot"></span>
+              <span class="otziv__dot js-otziv-dot"></span>
+              <span class="otziv__dot js-otziv-dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <ul class="list footer__list">
+            <li class="list__item footer__item">
+              <span class="footer__heading text js-footer-heading"
+                >Информационный центр</span
+              >
+              <ul class="list footer__sub-list js-footer-sub">
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">О нас</a>
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">Отзывы</a>
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">Партнерам</a>
+                </li>
+              </ul>
+            </li>
+            <li class="list__item footer__item">
+              <span class="footer__heading text js-footer-heading"
+                >Продукты</span
+              >
+              <ul class="list footer__sub-list js-footer-sub">
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link"
+                    >Страховка для Шенгена</a
+                  >
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">Страховка для России</a>
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">Страховка в страны</a>
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link"
+                    >Горнолыжная страховка</a
+                  >
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link">Годовая страховка</a>
+                </li>
+              </ul>
+            </li>
+            <li class="list__item footer__item">
+              <span class="footer__heading text js-footer-heading"
+                >Документы</span
+              >
+              <ul class="list footer__sub-list js-footer-sub">
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link"
+                    >Пользовательское соглашение</a
+                  >
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link"
+                    >Политика обработки данных</a
+                  >
+                </li>
+                <li class="list__item footer__sub-item">
+                  <a href="#" class="footer__link link"
+                    >Политика информационной безопасности</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="list__item footer__item">
+              <span class="footer__heading text">Связаться с нами</span>
+              <ul class="list footer__social-list">
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/youtube.png"
+                      alt="YouTube"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/vk (1).png"
+                      alt="VK"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/facebook.png"
+                      alt="Facebook"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/twitter.png"
+                      alt="Twitter"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/instagram (1).png"
+                      alt="Instagram"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/telegram (1).png"
+                      alt="Telegram"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/whatsapp (1).png"
+                      alt="WhatsApp"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+                <li class="list__item footer__social-item">
+                  <a href="#" class="footer__social-link link">
+                    <img
+                      src="./images/tiktok 1.png"
+                      alt="TikTok"
+                      class="img footer__social-img"
+                    />
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
